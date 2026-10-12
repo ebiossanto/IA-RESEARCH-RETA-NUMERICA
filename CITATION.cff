@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Se usar este material de estudo, cite como:"
+authors:
+  - family-names: "Soares dos Santos"
+    given-names: "Euzébio"
+title: "Reta Numérica — Estudos Matemáticos"
+version: 1.0.0
+date-released: 2026-10-12
+repository-code: "https://github.com/ebiossanto/IA-RESEARCH-RETA-NUMERICA"
+license: MIT
+keywords: ["reta numerica", "matematica", "teoria dos numeros", "primos", "topologia", "empacotamento quantico"]
+abstract: "Estudos de ideias sobre a reta numérica: teoria da emergência numérica, topologia da reta, cobertura modular, densidade e distribuição de primos, lacunas entre compostos, termodinâmica dos primos e empacotamento quântico estruturado (EQE). Trabalho marcado como ESTUDO."
+type: dataset

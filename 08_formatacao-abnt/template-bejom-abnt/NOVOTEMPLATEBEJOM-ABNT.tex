@@ -1,0 +1,364 @@
+%========================================================================
+%% ANTES DE COMPILAR O ARQUIVO NOVOTEMPLATEBEJOM.tex O AUTOR DEVE
+%% SE CERTIFICAR DE QUE OS ARQUIVO BEJOMABNT.cls, BIBLIOGRAFIA.bib E BRAZILIAN-ABNT-ABNT.lbx ESTÃO NO MESMO
+%% DIRETORIO.
+
+
+
+%% POR FAVOR, NÃO FAÇA ALTERAÇÕES QUE AFETEM A FORMATAÇÃO FINAL DO TEXTO
+%========================================================================
+
+
+\documentclass{BEJOMABNT}
+%========================================================================
+
+% POR FAVOR, ESCOLHA A LÍNGUA ADEQUADA AO SEU TEXTO
+% Comentar ou descomentar os demais pacotes, de acordo com a língua ESCOLHIDA.
+%
+\usepackage[brazil]{babel}      % para texto em Português 
+%\usepackage[english]{babel}    % para texto em Inglês
+%\usepackage[spanish]{babel}    % para texto em Espanhol
+%
+%=========================================================================
+%
+%ATIVAR CASO NECESSÁRIO PARA A COMPILAÇÃO
+%\usepackage[utf8]{inputenc}   % para acentuação em Português - uma alternativa ao [latin1]{inputenc}.  Desnecessário ativar no overleaf.
+%\usepackage[latin1]{inputenc}   % para acentuação em Português - [utf8]{inputenc}.  Desnecessário ativar no overleaf.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% TODOS OS CAMPOS DO BLOCO A SEGUIR DEVEM SER PREENCHIDOS PELO AUTOR
+%
+% Preenchimento ed título, subtítulo e autor
+\title{Orientações para a preparação de trabalhos para publicação no periódico Brazilian Electronic Journal of Mathematics}
+ % Defina o título do documento
+\def\subtitle{Subtítulo, se houver}  % Defina o subtítulo, se houver 
+%
+\author{  
+    \begin{multicols}{2}
+        % Autor 1 - Fica na primeira coluna-Célula 1
+        \noindent Autor Um de Souza \\ 
+        Universidade Federal de Xxxxxxx, Departamento ou Unidade, City, MG, Brazil. \\ 
+        \textit{E-mail:} \href{mailto:autorum@email.br}{autorum@email.br} \\ 
+        \href{https://orcid.org/0000-0000-0000-0000}{https://orcid.org/0000-0000-0000-0000 \includegraphics[width=7pt]{orcid.png}}
+       \columnbreak % Força a quebra para a segunda coluna             
+        \begin{flushright} 
+            % Autor 2 - Vai para a segunda coluna-célula 2
+            \noindent Autor Dois de Souza \\ 
+            Universidade Federal de Yyyyyyy, Departamento ou Unidade, City, MG, Brazil. \\ 
+            \textit{E-mail:} \href{mailto:autordois@email.br}{autordois@email.br} \\ 
+            \hfill \href{https://orcid.org/0000-0000-0000-0000}{https://orcid.org/0000-0000-0000-0000 \includegraphics[width=7pt]{orcid.png}}      
+            \newline \newline           
+            % Autor 3 - Vai para a Célula 4
+            \noindent Autor Três de Souza \\ 
+            Universidade Federal de Zzzzzzz, Departamento ou Unidade, City, MG, Brazil. \\ 
+            \textit{E-mail:} \href{mailto:autortres@email.br}{autortres@email.br} \\ 
+            \href{https://orcid.org/0000-0000-0000-0000}{https://orcid.org/0000-0000-0000-0000 \includegraphics[width=7pt]{orcid.png}}
+        \end{flushright} 
+    \end{multicols}
+}
+%===========================================================================
+%Preencha com um resumo do título para o cabeçalho das páginas
+\setshorttitle{Título Resumido do Trabalho} %  (Preenchido pelo autor - conferido pelo editor)
+%===========================================================================
+%Preencha com os nomes dos autores abreviados para o cabeçalho das páginas 
+\setshortauthors{DE SOUZA, A. U.; CASTRO, A. D.; DA SILVA, A. T.} %  (Preenchido pelo autor - conferido pelo editor)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\label{firstpage}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%POR FAVOR NÃO ALTERE OS COMANDOS DESTE BLOCO.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\thispagestyle{firstpage} % Aplica o estilo da primeira página
+ \vspace{-0.4cm}
+{\color{orange} {\large \hfill Educação Matemática; Estatística}} % Aqui vai a seção da revista na qual o artigo será submetido
+ % \vspace{0.7cm} 
+  \linenumbers %comando para colocar números das linhas (será utilizado pelos pareceristas). Tirar na versão final%
+  
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%  
+\maketitle  %  Exibe o título, subtítulo e autor com a formatação definida
+\vspace{0.75cm} 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+ %Por favor preencha o campo abaixo com o(s) número(s) MSC (Mathematics Subject Classification). A lista completa com os códigos pode ser encontrada em: https://mathscinet.ams.org/mathscinet/msc/pdfs/classifications2020.pdf. O artigo deve receber apenas um código primário e, se for o caso, um ou mais códigos secundários. Cada código deve ser formado por 5 dígitos. Veja mais informações em: https://mathscinet.ams.org/msc/msc2010.html.
+ 
+ \hfill{\bf Mathematics Subject Classification \href{https://mathscinet.ams.org/msc/msc2010.html}{({\color{blue} MSC)}}:}  9702, 5687, 3478.   %Alterar os números apenas.
+
+\vspace{0.5cm} 
+ 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% 
+% A SEGUIR VOCÊ DEVERÁ INSERIR, NOS CAMPOS CORRESPONDENTES, OS TRÊS TÍTULOS E O TRÊS RESUMOS, SEGUIDOS DAS RESPECTIVAS PALAVRAS CHAVES. POR FAVOR NÃO ALTERE OS ESPAÇAMENTOS.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{abstract}
+{\bf Resumo}. Neste espaço deve ser incluído um curto resumo o qual deve ser um texto independente, em um único parágrafo. Você encontrará três espaços para inserção de resumos, sendo o primeiro na língua portuguesa, que é a língua oficial da revista, o segundo em inglês e o terceiro em espanhol. A formatação dos resumos, assim como de todo o texto já está estabelecida no arquivo BEJOMABNT.cls, e portanto, é necessário que este arquivo esteja na mesma pasta que o arquivo de extensão .tex.  Por favor, não inclua no resumo citações, figuras ou fórmulas. Cada resumo deve ter no mínimo 150 e no máximo 300 palavras e deve ser seguido por 3 a 5 palavras-chave. Os artigos deverão conter no mínimo 12 e no máximo 25 páginas, incluindo-se as referências e os resumos. O resumo deverá ser seguido por 3 a 5 palavras-chave, com iniciais minúsculas (exceto no caso de nomes próprios). Você encontrará também espaço específico para inclusão do número MSC (Mathematics Subject Classification), sendo recomendado que se insira apenas um número primário e no máximo três secundários. Os títulos das seções numeradas podem ser alterados, mas os títulos das seções não numeradas devem ser mantidos.
+
+\vspace{0.5cm}
+
+\noindent {\bf Palavras-chave}. Tecnologias digitais, educação matemática, formação do pedagogo. 
+\end{abstract}
+
+
+\begin{titulo2}[Guidelines for the preparation of papers for publication in the Brazilian Electronic Journal of Mathematics]
+{Subtitle, if there is one}
+\end{titulo2}
+
+
+\begin{abstract}
+{\bf Abstract}. In this space, a short abstract must be included, which should be an independent text in a single paragraph. You will find three spaces for inserting abstracts: the first in Portuguese, which is the official language of the journal, the second in English, and the third in Spanish. The formatting of the abstracts, as well as the entire text, is already established in the file BEJOMABNT.cls, so this file must be in the same folder as the .tex file. Please do not include citations, figures, or formulas in the abstract. Each abstract must have a minimum of 150 and a maximum of 300 words and should be followed by 3 to 5 keywords. Articles must contain a minimum of 12 and a maximum of 25 pages, including references and abstracts. The abstract should be followed by 3 to 5 keywords, with lowercase initials (except for proper names). There is also a specific space for including the MSC (Mathematics Subject Classification) number, and it is recommended to insert only one primary number and a maximum of three secondary ones. The titles of numbered sections may be modified, but the titles of unnumbered sections must be maintained.
+
+\vspace{0.5cm}
+
+\noindent {\bf Keywords}.  Digital technologies, mathematics education, pedagogue training. 
+\end{abstract}
+
+\begin{titulo3}[Directrices para la preparación de trabajos para su publicación en la revista Brazilian Electronic Journal of Mathematics]
+{Subtítulo, en caso de existir}
+\end{titulo3}
+
+ 
+\begin{abstract} 
+{\bf Resumen}. En este espacio debe incluirse un breve resumen, el cual debe ser un texto independiente en un solo párrafo. Encontrará tres espacios para la inserción de resúmenes: el primero en portugués, que es el idioma oficial de la revista, el segundo en inglés y el tercero en español. El formato de los resúmenes, así como de todo el texto, ya está establecido en el archivo BEJOMABNT.cls, por lo que este archivo debe estar en la misma carpeta que el archivo .tex. Por favor, no incluya citas, figuras ni fórmulas en el resumen. Cada resumen debe tener un mínimo de 150 y un máximo de 300 palabras y debe ir seguido de 3 a 5 palabras clave. Los artículos deben contener un mínimo de 12 y un máximo de 25 páginas, incluidas las referencias y los resúmenes. El resumen debe ir seguido de 3 a 5 palabras clave, con iniciales en minúsculas (excepto en el caso de nombres propios). También hay un espacio específico para la inclusión del número MSC (Mathematics Subject Classification), recomendándose insertar solo un número primario y un máximo de tres secundarios. Los títulos de las secciones numeradas pueden modificarse, pero los títulos de las secciones no numeradas deben mantenerse.
+
+\vspace{0.5cm}
+
+\noindent {\bf Palabras clave}. Tecnologías digitales, educación matemática, formación de pedagogos.
+\end{abstract}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%5%%%%%
+%
+\section{Introdução}
+
+O periódico Brazilian Electronic Journal of Mathematics (BEJOM) é um veículo do Curso de Matemática do Instituto de Ciências Exatas e Naturais do Pontal (ICENP), da Universidade Federal de Uberlândia (UFU), de registro  e divulgação científica, que tem como objetivos publicar: resultados, finais ou parciais, de pesquisas científicas; resenhas/revisões de produções científicas ou acadêmicas relevantes; relatos de experiências e produtos educacionais obtidos em programas de mestrado profissional, realizadas no âmbito das áreas de Educação Matemática, Probabilidade e Estatística, Matemática Pura e Matemática Aplicada,  que  apresentem consistência e rigor em sua abordagem. As contribuições devem ser originais e inéditas.
+
+\
+
+O periódico oferece \textbf{dois tipos de templates} para a submissão de artigos. 
+Este template é \textbf{exclusivamente} para artigos destinados às Seções Educação Matemática e Estatística. Para submeter artigos a estas seções os autores devem optar pelo template \textbf{NEWTEMPLATEBEJOM-ABNT} (para textos em LaTeX) ou  \textbf{NEWTEMPLATE BEJOM-WORD} (para textos em Word), ambos baseados no sistema de citação Autor\slash Ano e nas normas  ABNT. 
+
+\section{Desenvolvimento}
+
+Iniciamos esta seção observando que todas as referências e citações deste template são fictícias e têm apenas fins ilustrativos, assim como os textos a seguir.
+
+\subsection{Número MSC.}
+%
+O autor deverá fornecer o(s) número(s) MSC (Mathematics Subject Classification). A lista completa com os códigos MSC pode ser encontrada em:
+ \url{https://mathscinet.ams.org/mathscinet/msc/pdfs/classifications2020.pdf}.
+ 
+\noindent Cada artigo deve receber apenas um código primário e, se for o caso, um ou mais códigos secundários. Cada código deve ser formado por 5 dígitos. Veja mais informações em:
+ \url{https://mathscinet.ams.org/msc/msc2010.html}. Veja um exemplo a seguir: 
+
+\noindent Mathematics Subject Classification \href{https://mathscinet.ams.org/msc/msc2010.html}{({\color{blue} MSC)}}:  9702, 5687, 3478. 
+
+\subsection{Figuras e tabelas}
+
+ A Figura \ref{fig:minhafigura} a seguir, é um exemplo de como inserir uma figura no texto. Observe que a legenda aparece no alto, alinhada à esquerda da figura e a fonte centralizada abaixo. 
+%
+\begin{figure}[http!]
+    \centering
+    \begin{minipage}{0.5\textwidth} % Mantém a largura consistente
+        \captionsetup{justification=raggedright} % Alinhamento à esquerda
+        \caption{Legenda descritiva da figura.} % Legenda acima
+        \label{fig:minhafigura} % O label deve estar logo após o caption
+        \includegraphics[width=\linewidth]{temp1.png}
+      \captionsetup{justification=centering} % Centraliza a fonte
+        \caption*{\footnotesize Fonte: Minha fonte.} %Fonte abaixo e centralizada
+    \end{minipage}
+\end{figure}
+
+\begin{quadro}{\centering Exemplo de Quadro}
+    \begin{tabular}{|c|c|c|}
+        \hline
+        Coluna 1 & Coluna 2 & Coluna 3 \\
+        \hline
+        A1 & B1 & C1 \\
+        A2 & B2 & C2 \\
+        A3 & B3 & C3 \\
+        \hline
+    \end{tabular}
+    \captionsetup{justification=centering}
+    \caption*{\footnotesize Fonte: Minha fonte.} % Fonte abaixo e centralizada
+\end{quadro}
+
+\begin{table}[h]
+\centering
+%\begin{minipage}{0.8\textwidth} % Ajuste para centralizar a tabela
+%    \centering % Centraliza a tabela
+    \captionsetup{justification=centering} % Alinhamento à esquerda para a legenda principal
+    \caption{Exemplo de tabela com legenda descritiva.}
+    \label{tab:minhatabela}
+    \begin{tabular}{c c c}
+        \hline
+        Coluna 1 & Coluna 2 & Coluna 3 \\
+        \hline
+        A1 & B1 & C1 \\
+        A2 & B2 & C2 \\
+        A3 & B3 & C3 \\
+        \hline
+    \end{tabular}
+    \captionsetup{justification=centering} % Centraliza a fonte abaixo
+    \caption*{\footnotesize Fonte: Minha fonte.} % Fonte abaixo e centralizada
+%\end{minipage}
+\end{table}
+%=============================================================================
+% Exemplo de Quadro
+
+\subsection{Teoremas, Lemas, etc.}
+
+Use Use
+\begin{itemize}
+  \item \verb|\begin{teorema} ... \end{teorema}| ? para inserir teoremas.
+  \item \verb|\begin{lema} ... \end{lema}| ? para inserir lemas.
+  \item \verb|\begin{prop} ... \end{prop}| ? para inserir proposições.
+  \item \verb|\begin{defin} ... \end{defin}| ? para inserir definições.
+  \item \verb|\begin{cor} ... \end{cor}| ? para inserir corolários.
+  \item \verb|\begin{afirm} ... \end{afirm}| ? para inserir afirmações.
+  \item \verb|\begin{obs} ... \end{obs}| ? para inserir observações.
+  \item \verb|\begin{proof} ... \end{proof}| ? para inserir demonstrações.
+\end{itemize}
+
+%\begin{itemize}%for english text
+%  \item \verb|\begin{theorem} ... \end{theorem}| ? for theorems.
+%  \item \verb|\begin{lemma} ... \end{lemma}| ? for lemmas.
+%  \item \verb|\begin{proposition} ... \end{proposition}| ? for propositions.
+%  \item \verb|\begin{definition} ... \end{definition}| ? for definitions.
+%  \item \verb|\begin{corollary} ... \end{corollary}| ? for corollaries.
+%  \item \verb|\begin{claim} ... \end{claim}| ? for claims.
+%  \item \verb|\begin{remark} ... \end{remark}| ? for remarks.
+% \item \verb|\begin{proof} ... \end{proof}| ? for proofs.
+%\end{itemize}
+
+% Exemplo
+%\begin{teorema}
+%A soma dos ângulos internos de um triângulo é \(180^\circ\).
+%\end{teorema}
+%
+%\begin{proof}
+%Considere um triângulo com vértices \( A, B, C \). Trace uma linha paralela à base do triângulo passando pelo vértice oposto. Os ângulos internos do triângulo formam um conjunto de ângulos alternos internos com essa linha, e a soma deles é \(180^\circ\).
+%\end{proof}
+%
+%
+\section{Contribuições Adicionais}
+Os títulos das seções numeradas são livres e podem ser alterados, porém as seções não numeradas não devem ter os títulos alterados.
+
+\section{Nota importante sobre as  referências bibliográficas}
+
+\subsection{Instruções para inserção das Referências}
+
+As referências do artigo devem ser gerenciadas utilizando o pacote \textbf{BibLaTeX}, garantindo padronização e consistência na citação das fontes. O arquivo \texttt{referencias.bib} e a classe \texttt{BEJOMABNT.cls} já são fornecidos junto com o template, e ambos devem estar na mesma pasta que o arquivo principal \texttt{.tex}, assim como as cinco figuras (png). Os autores devem seguir as instruções abaixo para o correto preenchimento e compilação. Salve o arquivo após finalizar o preenchimento ou após cada nova alteração.
+
+\subsubsection{Preenchimento do arquivo \texttt{.bib}}
+\begin{itemize}
+    \item Insira cada referência no arquivo \texttt{referencia.bib}, utilizando o formato apropriado para cada tipo de fonte (artigo, livro, capítulo, etc.).
+    \item Exemplo de entrada para um artigo:
+    \begin{verbatim}
+@article{silva2024,
+  author = {João da Silva},
+  title = {Título do Artigo},
+  journal = {Nome da Revista},
+  year = {2024},
+  volume = {10},
+  number = {2},
+  pages = {100-120},
+  doi = {10.1000/example}
+}    \end{verbatim}
+%
+    \item Cada referência deve ter um identificador único (chave), que será usada para citação no texto.
+\end{itemize}
+
+\subsubsection{Uso das citações no texto}
+Para citações indiretas, devem ser usados os seguintes comandos:
+\begin{itemize}
+    \item \texttt{\textbackslash cite\{chave\}}, gera saídas do tipo \cite{Lee2020}.
+    \item \texttt{\textbackslash cite[pp. 45-47]\{chave\}}, gera saídas do tipo\cite[pp. 45-47]{WalkerEtAl2020}.
+    \item \texttt{\textbackslash textcite\{chave\}}, para citações do tipo ``De acordo com \textcite{Lee2020}, a álgebra e a geometria impulsionaram novas metodologias em pesquisas matemáticas".
+\end{itemize}
+
+\noindent Somente as referências citadas no texto aparecerão no pdf compilado (em ordem alfabética).
+
+Este parágrafo fictício ilustra o uso de referências no template. \textcite{freire1987} oferece uma perspectiva crítica, em diálogo com \textcite{ranciere2015} e \textcite{hernandez2000}, ao tratar dos aspectos emancipatórios e culturais da educação. A ideia de portfólios como instrumentos reflexivos, presente em \textcite{sa-chaves2004}, \textcite{amato2022} e \textcite{gomes2004}, articula-se às escritas de si exploradas por \textcite{arfuch2010} e \textcite{cunha2007}, além das narrativas discutidas em \textcite{bortolazzo2010}, \textcite{tizzo2019} e \textcite{zaqueu-xavier2019}. Na educação matemática, destacam-se \cites{garnica2006}{garnica2015}{garnica2017}, a história oral em \textcite{silva2018} e a reflexão metodológica em \textcite{portelli2009}. \textcite{ferreira2016} associa história oral e ensino, ampliando a visão de \textcite{miguel2004}. Já \textcite{perrot2005} e \textcite{chassot2004} problematizam silenciamentos históricos. Por fim, \textcite{barros2015} traz uma leitura poética do cotidiano, enquanto \cites{Smith2020}{TaylorGreen2021} evidenciam o potencial de práticas interdisciplinares e estatísticas em análises educacionais.
+
+
+Para citações diretas longas (mais de três linhas), utilize o ambiente \\ \verb|\begin{citar} ... \end{citar}|:
+
+\begin{citar}
+     Texto da citação longa. Este ambiente já está formatado. Texto texto texto texto texto texto. \cite[pp. 45-47]{WalkerEtAl2020}.
+\end{citar}
+
+\subsection{Compilação do Documento}
+A compilação correta requer o uso do \textbf{Biber}. Siga os passos de acordo com o editor utilizado:
+
+\subsection{Configuração da Compilação no TeXmaker e Overleaf}
+
+Para garantir a correta geração das referências bibliográficas, o \texttt{biber} deve ser utilizado na sequência de compilação. Siga as instruções abaixo para configurar o TeXmaker e o Overleaf corretamente.
+
+\subsubsection{No TeXmaker}
+
+\begin{enumerate}
+    \item Acesse o menu \textbf{``Opções"  ``Configurar o TeXmaker"}.
+    \item Selecione a aba \textbf{``Compilar"}.
+    \item No campo \textbf{``Compilação Rápida"}, marque a opção \textbf{``Usuário"} (USER).
+    \item No campo correspondente, insira a sequência de comandos (copie e cole no seu TEXmaker) a seguir: (ver arquivo .tex).\\
+    % Copie e cole no seu TEXmaker o comando a seguir:     pdflatex -synctex=1 -interaction=nonstopmode %.tex | biber %.bcf | pdflatex -synctex=1 -interaction=nonstopmode %.tex | pdflatex -synctex=1 -interaction=nonstopmode %.tex
+    Obs. Para evitar erros ao copiar, o comando só ficará visível no arquivo .tex. Ele não aparecerá no pdf.
+
+   
+    \item Clique em \textbf{``OK"} para salvar as configurações.
+    \item Para compilar corretamente, utilize a opção \textbf{``Compilar"} (\texttt{F1}).
+    \item Caso apareça a solicitação de autorização para instalação de pacotes faltantes, dê OK.
+\end{enumerate}
+
+\subsubsection{No Overleaf}
+
+No Overleaf, o processo de compilação geralmente já está configurado para usar o \texttt{biber}, mas você deve se certificar de que todos os arquivos necessários estão carregados. Basta criar um novo projeto e fazer o upload da pasta \textbf{NOVOTEMPLATEBEJOM-ABNT.ZIP}  e compilar normalmente. Na pasta estão todos os arquivos necessários.
+
+\subsubsection{Arquivos Necessários}
+
+Utilizando qualquer compilador certifique-se de que os seguintes arquivos estejam na mesma pasta do arquivo \texttt{.tex}:
+
+\begin{itemize}
+\item O arquivo \texttt{NOVOTEMPLATEBEJOM-AMS.tex}
+    \item O arquivo \texttt{referencias.bib} contendo as referências bibliográficas.
+    \item A classe \texttt{BEJOMAMS.cls}.
+    \item As cinco figuras .png da pasta.
+    \item O arquivo \texttt{brazilian-abnt-abnt.lbx}, que define o estilo das referências para o formato ABNT.
+\end{itemize}
+
+
+Recomendamos fortemente o uso do \textbf{overleaf}. 
+
+\section{Resultados}
+Esta seção apresenta os principais resultados derivados da pesquisa. Essas descobertas contribuem para o avanço da compreensão das estruturas matemáticas e suas aplicações em várias áreas, particularmente em álgebra, análise real e topologia. Os resultados também são significativos no contexto de melhorar as abordagens educacionais em matemática, conforme evidenciado pelo trabalho de Turner, Kim e Patel \cite{TKP2023}, que enfatiza métodos inovadores para o ensino de conceitos matemáticos complexos (texto e referências fictícias). Um exemplo recorrente de citação são os "\textbf{documentos legais e decretos}", como por exemplo \cite{Brasil2010} e \cite{BrasilDEB2013}.
+
+\section{Conclusão}
+Concluimos apresentando o comando para inserir múltiplas referências: par isso utilize o comando \textbackslash cites\{ Lee2020 , \ , \ , \ ,  OnlineSource \}, que gera a saída \cites{Lee2020, Martin1998, ClarkEvans2007, WalkerEtAl2020, TaylorGreen2021, TKP2023, Davis2021, Harris2015,  OnlineSource}.  
+%
+\section*{Conflitos de Interesse} %Seções não numeradas não devem ter os títulos alterados
+Os autores declaram que não têm conflitos de interesse.
+%
+\section*{Agradecimentos} %Seções não numeradas não devem ter os títulos alterados
+Nesta seção vão os agradecimentos e/ou apoios financeiros, se houver. Se o trabalho não teve financiamento, basta escrever:\\
+Este trabalho foi realizado sem apoio financeiro. %
+%
+\section*{Aprovação do Comitê de Ética} %Seções não numeradas não devem ter os títulos alterados
+Não se aplica. %Caso seja aplicável, descrever aqui.
+%
+%=============================================================================
+%Aqui serão impressas as Referências bibliográficas
+\setlength{\bibhang}{0pt} % Remove indentação na bibliografia
+\printbibliographywithsection %Imprime as referências e a seção de termo de LICENÇA.
+%=============================================================================
+%
+% Definindo o autor correspondente.  Preencha com o nome e e_mail do autor que submeteu o trabalho
+\autorCorrespondente{Nome do Autor}{email@exemplo.com}
+%
+%=============================================================================
+%
+%Aqui o autor preenche a data  de submissão e o editor as datas  de aceite e publicação
+\submissiondates{ Autor,  coloque aqui a data de submissão }{Data de aceite - preenchido pelo editor}{Data de publicação - preenchido pelo editor}% Utilizar o formato: Mes dia, ano. Exemplo: July 20, 2025.
+\end{document}
+===========================================================================
+

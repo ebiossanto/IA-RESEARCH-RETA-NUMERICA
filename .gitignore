@@ -1,0 +1,14 @@
+# Logs de build e artefatos
+__pycache__/
+*.py[cod]
+*.jl/
+# Windows
+desktop.ini
+Thumbs.db
+Desktop.ini
+# Gerados pelo script de verificação
+resultados_verificacao.csv
+# Editor
+.vscode/
+.idea/
+.DS_Store
